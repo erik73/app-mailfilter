@@ -10,7 +10,7 @@
 [![GitHub Activity][commits-shield]][commits]
 
 A mailfilter based on Rspamd and ClamAV for the Mailserver
-app published in this repository.
+app published my repository.
 
 ## About
 
